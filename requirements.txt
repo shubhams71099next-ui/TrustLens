@@ -1,0 +1,15 @@
+setuptools
+pandas
+numpy
+pyyaml
+torch
+transformers
+sentence-transformers
+scikit-learn
+matplotlib
+python-box==6.0.2
+tqdm
+ensure==1.0.2
+joblib
+types-PyYAML
+-e .
