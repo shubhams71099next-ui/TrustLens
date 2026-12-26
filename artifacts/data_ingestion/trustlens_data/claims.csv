@@ -1,0 +1,16 @@
+doc_id,claim,label,claim_type
+bank_01,The minimum balance is 10000 rupees.,Supported,exact
+bank_01,Interest is credited quarterly.,Supported,paraphrase
+bank_01,The penalty for low balance is 1000 rupees.,Contradicted,wrong_number
+bank_01,Interest is paid every month.,Contradicted,wrong_number
+bank_01,The account offers a free credit card.,Not in document,not_mentioned
+hr_01,Employees get 20 paid leave days annually.,Supported,paraphrase
+hr_01,All unused leave can be carried forward.,Contradicted,quantifier
+hr_01,A medical certificate is needed for sick leave longer than 2 days.,Supported,paraphrase
+hr_01,Employees can encash their unused leave.,Not in document,not_mentioned
+hr_01,Employees get 25 days of paid leave.,Contradicted,wrong_number
+sap_01,A MATMAS IDoc is created when material master data changes.,Supported,paraphrase
+sap_01,The IDoc is sent to BTP Integration Suite.,Supported,exact
+sap_01,The IDoc is sent directly to the target system without middleware.,Contradicted,negation
+sap_01,Failed messages are automatically reprocessed.,Not in document,not_mentioned
+sap_01,Failed messages show an error status in the monitor.,Supported,paraphrase

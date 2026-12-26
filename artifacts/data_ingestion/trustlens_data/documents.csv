@@ -1,0 +1,4 @@
+doc_id,domain,text
+bank_01,Banking,The savings account requires a minimum balance of 10000 rupees. A penalty of 500 rupees is charged if the balance falls below the minimum. Interest is paid every quarter. ATM withdrawals are free up to 5 times per month.
+hr_01,HR Policy,Employees are entitled to 20 days of paid leave per year. Unused leave can be carried forward up to a maximum of 10 days. Sick leave requires a medical certificate if it exceeds 2 days.
+sap_01,SAP Interface,"When material master data is changed in SAP ECC, a MATMAS IDoc is generated. The IDoc is sent to BTP Integration Suite. If the message fails, it appears with error status in the message monitor."
