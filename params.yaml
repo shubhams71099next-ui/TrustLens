@@ -1,1 +1,6 @@
-key: val
+Thresholds:
+  support: 0.5   # claim is supported if the model is more than 50% sure for at least one sentence
+  contradiction: 0.5     # otherwise, its contradicted if the model is  more than 50% ure of contradiction
+
+#if neither  threshold is reached the claim is Not in the document
+
